@@ -140,7 +140,7 @@ src/
 
 > **Note:** This is a browser extension — it cannot run in Codespaces, StackBlitz, or any other cloud-based environment. It must be loaded into a local browser using developer mode.
 
-**Don't want to build from source?** Download the latest release zip from the [Releases page](../../releases), unzip it, and load the `dist/` folder directly in your browser. Skip to step 3 below.
+**Don't want to build from source?** Download the latest release zip from the [Releases page](https://github.com/LordZed86/DeQueue/releases), unzip it, and load the `dist/` folder directly in your browser. Skip to step 3 below.
 
 ---
 
